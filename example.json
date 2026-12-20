@@ -1,0 +1,21 @@
+{
+  "lifetime": 3,
+  "ops": [
+    {
+      "kind": "put",
+      "at": 1,
+      "key": "a",
+      "value": "tea"
+    },
+    {
+      "kind": "get",
+      "at": 3,
+      "key": "a"
+    },
+    {
+      "kind": "get",
+      "at": 4,
+      "key": "a"
+    }
+  ]
+}
